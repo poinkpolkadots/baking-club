@@ -1,0 +1,7 @@
+gunicorn
+flask
+flask_bcrypt
+flask_login
+dotenv
+os
+psycopg2
